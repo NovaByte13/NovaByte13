@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hey folks, I'm NovaByte13 📝
 
-<!--
-**NovaByte13/NovaByte13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer · Python & Django
 
-Here are some ideas to get you started:
+> Hi all! Shipping small and often. Mostly Scala. Loves indie games.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** Bash, PHP, Kotlin, Dart, Julia, SQL & PostgreSQL, C & Linux
+
+### Who am I
+
+- 🔭 Currently building a home lab setup
+- 💬 Ask me about automation
+
+_Feel free to reach out if something here resonates._
